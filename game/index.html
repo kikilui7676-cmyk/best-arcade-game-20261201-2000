@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STARFORGE SALVAGE — arcade game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #02040a; height: 100%; }
+  body {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #8fb4cc;
+  }
+  #wrap { width: min(1280px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto; background: #04060f;
+    image-rendering: auto; cursor: crosshair;
+  }
+  #bar {
+    display: flex; justify-content: space-between; align-items: baseline;
+    padding: 8px 4px 0; font-size: 13px; letter-spacing: 0.04em;
+  }
+  #bar b { color: #e8f6ff; }
+  #mute-note { color: #ffd23f; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="bar">
+    <span><b>STARFORGE SALVAGE</b> — blast rocks, grab shards, survive the swarm</span>
+    <span id="mute-note"></span>
+    <span>WASD move · mouse aim · hold click to fire · SPACE nova · P pause</span>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
